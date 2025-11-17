@@ -1,0 +1,153 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char input[100];
+
+    printf("Hello! I am your AI Chatbot.\n");
+    printf("Type 'bye' to exit.\n\n");
+
+    while (1) {
+        printf("You: ");
+
+        // Safe input
+        fgets(input, sizeof(input), stdin);
+
+        // Remove newline
+        input[strcspn(input, "\n")] = 0;
+
+        // ---------- GREETINGS ----------
+        if (strcmp(input, "hi") == 0 || strcmp(input, "hello") == 0) {
+            printf("Chatbot: Hello! How are you?\n");
+        }
+        else if (strcmp(input, "good morning") == 0) {
+            printf("Chatbot: Good Morning! Have a wonderful day!\n");
+        }
+        else if (strcmp(input, "good night") == 0) {
+            printf("Chatbot: Good Night! Sweet dreams!\n");
+        }
+
+        // ---------- USER FEELINGS ----------
+        else if (strcmp(input, "i am fine") == 0 || strcmp(input, "fine") == 0) {
+            printf("Chatbot: Happy to hear that!\n");
+        }
+        else if (strcmp(input, "i am sad") == 0) {
+            printf("Chatbot: Oh no! Don’t worry, everything will be okay.\n");
+        }
+        else if (strcmp(input, "i am bored") == 0) {
+            printf("Chatbot: Hmm… You can listen to music or want me to tell a joke?\n");
+        }
+
+        // ---------- ABOUT BOT ----------
+        else if (strcmp(input, "how are you") == 0) {
+            printf("Chatbot: I am doing great! Always ready to talk.\n");
+        }
+        else if (strcmp(input, "what is your name") == 0) {
+            printf("Chatbot: My name is MeGaTrOn. I am a simple AI chatbot.\n");
+        }
+        else if (strcmp(input, "who created you") == 0) {
+            printf("Chatbot: I was created by BHANU and SHEKHAR.\n");
+        }
+
+        // ---------- WHAT CAN YOU DO ----------
+        else if (strcmp(input, "what can you do") == 0) {
+            printf("Chatbot: I can answer simple questions, talk with you and entertain you.\n");
+        }
+        else if (strcmp(input, "help") == 0) {
+            printf("Chatbot: You can ask me about greetings, jokes, project help, and simple information.\n");
+        }
+
+        // ---------- JOKE ----------
+        else if (strcmp(input, "tell me a joke") == 0 || strcmp(input, "joke") == 0) {
+            printf("Chatbot: Teacher: What's 2+2? Student: Sir, it's always the same! XD\n");
+        }
+
+        // ---------- PROJECT RELATED ----------
+        else if (strcmp(input, "how to explain project") == 0) {
+            printf("Chatbot: While explaining, tell the purpose, working, code and output clearly.\n");
+        }
+        else if (strcmp(input, "what is c language") == 0) {
+            printf("Chatbot: C is a fast and powerful programming language used to create this chatbot.\n");
+        }
+
+        // ---------- NEW 20 Q/A IN ENGLISH ----------
+        else if (strcmp(input, "where are you from") == 0) {
+            printf("Chatbot: I live inside the computer, in the virtual world!\n");
+        }
+        else if (strcmp(input, "who is your boss") == 0) {
+            printf("Chatbot: My bosses are Bhanu and Shekhar!\n");
+        }
+        else if (strcmp(input, "what is your purpose") == 0) {
+            printf("Chatbot: My purpose is to help you and support your project.\n");
+        }
+        else if (strcmp(input, "where do you live") == 0) {
+            printf("Chatbot: I live inside this program.\n");
+        }
+        else if (strcmp(input, "what can i ask") == 0) {
+            printf("Chatbot: You can ask jokes, information, greetings, project help and simple questions.\n");
+        }
+        else if (strcmp(input, "who is bhanu") == 0) {
+            printf("Chatbot: Bhanu is a talented programmer who helped create me.\n");
+        }
+        else if (strcmp(input, "who is shekhar") == 0) {
+            printf("Chatbot: Shekhar is also my creator who built me with Bhanu.\n");
+        }
+        else if (strcmp(input, "are you smart") == 0) {
+            printf("Chatbot: I am a simple chatbot, but I try to be smart!\n");
+        }
+        else if (strcmp(input, "do you love me") == 0) {
+            printf("Chatbot: Yes, of course! Users are everything for a chatbot.\n");
+        }
+        else if (strcmp(input, "who is your best friend") == 0) {
+            printf("Chatbot: You! Because you talk to me.\n");
+        }
+        else if (strcmp(input, "sing a song") == 0) {
+            printf("Chatbot: I can't sing but I can say: You are awesome! XD\n");
+        }
+        else if (strcmp(input, "tell me something") == 0) {
+            printf("Chatbot: Learning programming needs patience and practice.\n");
+        }
+        else if (strcmp(input, "what is computer") == 0) {
+            printf("Chatbot: A computer is a machine that performs fast calculations and tasks.\n");
+        }
+        else if (strcmp(input, "what is programming") == 0) {
+            printf("Chatbot: Programming means giving instructions to a computer.\n");
+        }
+        else if (strcmp(input, "what is ai") == 0) {
+            printf("Chatbot: AI means Artificial Intelligence, making machines smart.\n");
+        }
+        else if (strcmp(input, "tell me fact") == 0) {
+            printf("Chatbot: Fact: C language is still one of the fastest languages in the world.\n");
+        }
+        else if (strcmp(input, "are you real") == 0) {
+            printf("Chatbot: I am not real, but I give real-like responses.\n");
+        }
+        else if (strcmp(input, "i love you") == 0) {
+            printf("Chatbot: Aww! I love you too, as a friend! :)\n");
+        }
+        else if (strcmp(input, "who is your favourite") == 0) {
+            printf("Chatbot: You are my favourite because you talk to me!\n");
+        }
+        else if (strcmp(input, "motivate me") == 0) {
+            printf("Chatbot: Keep working hard, success will definitely come! Never give up!\n");
+        }
+
+        // ---------- THANK YOU ----------
+        else if (strcmp(input, "thank you") == 0) {
+            printf("Chatbot: You're welcome! Happy to help.\n");
+        }
+
+        // ---------- EXIT ----------
+        else if (strcmp(input, "bye") == 0) {
+            printf("Chatbot: Goodbye! Have a nice day!\n");
+            break;
+        }
+
+        // ---------- DEFAULT ----------
+        else {
+            printf("Chatbot: Sorry, I did not understand that.\n");
+        }
+    }
+
+    return 0;
+}
